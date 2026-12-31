@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-
+width, initial-scale=1.0">
+  <title>Đặt bánh – Lúa Mì Bakery</title>
+  <link href="css/style.css">
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Lúa Mì Bakery</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html#banh-ngot">Bánh ngọt</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-banh.html">Đặt bánh</a></li>
+        </ul>
+      </nav>
+      <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+      <form class="search-form">
+        <label for="">Tìm bánh</label>
+        <input type="text" id="tu-khoa" placeholder="Bánh kem, mousse...">
+        <button type="submit">Tìm</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đặt bánh</h1>
+    <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
+    <form method="post" action="xac-nhan.html" class="order-form">
+      <p>
+        <label for="ho-ten">Tên người nhận</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <p>
+        <label for="dien-thoai">Số điện thoại</label>
+        <input type="tel" id="dien-thoai" name="dien_thoai" required pattern="0[0-9]{9}">
+
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô dien_thoai -->
+      </p>
+      <p>
+        <label for="ngay-nhan">Ngày nhận</label>
+        <input type="date" id="ngay-nhan" name="ngay_nhan" required>
+      </p>
+      <p>
+        <label for="">Loại bánh</label>
+        <select id="loai-banh" name="loai_banh">
+          <option value="">-- Chọn --</option>
+          <option value="kem-dau">Bánh kem dâu</option>
+          <option value="mousse-xoai">Mousse xoài</option>
+          <option value="tiramisu">Tiramisu</option>  
+          <!-- HOAN_THIEN (Mục 4.3): điền for, thêm required cho select và 3 option -->
+        </select>
+      </p>
+      <p>
+        <label for="so-luong">Số lượng</label>
+        <input type="number" id="so-luong" name="so_luong" min="1" max="10" value="1">
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô so_luong -->
+      </p>
+      <p>
+        Cỡ bánh:
+        <input type="radio" id="co-banh-16" name="co_banh" value="16"> <label for="co-banh-16">16 cm</label>
+        <input type="radio" id="co-banh-20" name="co_banh" value="20"> <label for="co-banh-20" >20 cm</label>
+        <input type="radio" id="co-banh-24" name="co_banh" value="24"> <label for="co-banh-24">24 cm</label>
+        <!-- HOAN_THIEN (Mục 4.3): radio 20 cm, 24 cm (20 cm chọn sẵn) -->
+      </p>
+      <p>
+        Thêm:
+        <input type="checkbox" id="them-chu" name="them" value="chu"> <label for="them-chu">Viết chữ lên bánh</label>
+        <input type="checkbox" id="them-nen" name="them" value="nen"> <label for="them-nen">Nến sinh nhật</label>
+      </p>
+      <p>
+        <label for="loi-nhan">Lời nhắn</label>
+        <textarea id="loi-nhan" name="loi_nhan" maxlength="150" rows="4"></textarea>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, thêm maxlength="150" cho textarea -->
+      </p>
+      <p>
+        <button type="submit">Đặt bánh</button>
+        <!-- HOAN_THIEN (Mục 4.3): nút gửi -->
+      </p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Lúa Mì Bakery – 18 Hàng Bông, Hà Nội</p>
+      <p><a href="https://www.facebook.com/luami.demo" target="_blank" rel="noopener">Facebook Lúa Mì Bakery</a></p>
+    </div>
+  </footer>
+</body>
+</html>
